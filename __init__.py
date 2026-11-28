@@ -5,9 +5,9 @@
 bl_info = {
     "name": "Chain Parent",
     "author": "Nebula Computational Design <info@nblcd.com>",
-    "version": (1, 0, 0),
+    "version": (1, 0, 1),
     "blender": (3, 0, 0),
-    "location": "3D Viewport > Object > Parent > Chain Parent (Ctrl+P menu too)",
+    "location": "3D Viewport > Object > Parent > Chain Parent (Ctrl+Alt+P)",
     "description": "Parent selected objects in a chain: A -> B -> C -> D",
     "doc_url": "https://www.nblcd.com",
     "tracker_url": "mailto:info@nblcd.com",
@@ -110,12 +110,26 @@ def menu_func(self, context):
     self.layout.operator(OBJECT_OT_chain_parent.bl_idname, icon='LINKED')
 
 
+addon_keymaps = []
+
+
 def register():
     bpy.utils.register_class(OBJECT_OT_chain_parent)
     bpy.types.VIEW3D_MT_object_parent.append(menu_func)
 
+    # Dedicated shortcut: Ctrl+Alt+P in Object Mode (free in the default keymap).
+    kc = bpy.context.window_manager.keyconfigs.addon
+    if kc:
+        km = kc.keymaps.new(name="Object Mode", space_type='EMPTY')
+        kmi = km.keymap_items.new(OBJECT_OT_chain_parent.bl_idname, 'P', 'PRESS', ctrl=True, alt=True)
+        addon_keymaps.append((km, kmi))
+
 
 def unregister():
+    for km, kmi in addon_keymaps:
+        km.keymap_items.remove(kmi)
+    addon_keymaps.clear()
+
     bpy.types.VIEW3D_MT_object_parent.remove(menu_func)
     bpy.utils.unregister_class(OBJECT_OT_chain_parent)
 

@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "chain_parent"
-version = "1.0.0"
+version = "1.0.1"
 name = "Chain Parent"
 tagline = "Parent selected objects in a chain: A to B to C to D"
 maintainer = "Nebula Computational Design <info@nblcd.com>"
