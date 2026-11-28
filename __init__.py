@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Nebula Computational Design
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 bl_info = {
     "name": "Chain Parent",
     "author": "Nebula Computational Design <info@nblcd.com>",
