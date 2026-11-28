@@ -18,7 +18,7 @@ Objects never move: world transforms are preserved exactly, just like *Ctrl+P > 
 
 ## Installation
 
-1. Download `chain_parent-<version>.zip` (or build it, see [Building](#building)).
+1. Download `chain_parent-<version>.zip` from the **Assets** section of the [latest release](https://github.com/nebula-cd/Chain-Parenting/releases/latest) (or build it yourself, see [Building](#building)).
 2. In Blender open **Edit > Preferences > Get Extensions**.
 3. Click the **▾** menu in the top-right corner and choose **Install from Disk…**
 4. Select the zip file. The add-on is enabled automatically.
