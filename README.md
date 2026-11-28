@@ -10,6 +10,8 @@ Blender's own **Set Parent** (Ctrl+P) makes every selected object a child of the
 
 Objects never move: world transforms are preserved exactly, just like *Ctrl+P > Object*.
 
+![Chain Parent in Blender: a leg built from THIGH, SHIN, FOOT and TOE, chained in one step. The Outliner shows the nested hierarchy and the Adjust Last Operation panel shows the options.](media/viewport_screenshot.jpg)
+
 ## Requirements
 
 - Blender **4.2** or newer (packaged as a Blender extension)
