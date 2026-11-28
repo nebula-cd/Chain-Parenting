@@ -1,0 +1,30 @@
+schema_version = "1.0.0"
+
+id = "chain_parent"
+version = "1.0.0"
+name = "Chain Parent"
+tagline = "Parent selected objects in a chain: A to B to C to D"
+maintainer = "Nebula Computational Design <info@nblcd.com>"
+type = "add-on"
+
+website = "https://www.nblcd.com"
+
+tags = ["Object", "Rigging"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 Nebula Computational Design",
+]
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/.gitignore",
+  "/*.zip",
+  ".DS_Store",
+]
